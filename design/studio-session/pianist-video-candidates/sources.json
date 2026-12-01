@@ -1,0 +1,58 @@
+[
+  {
+    "label": "A",
+    "source": "/Users/kristofkubina/Pictures/2026 Noralights Pannonia Studio/DSCF0604.MOV",
+    "seconds": 2.5,
+    "description": "Side profile + grand piano",
+    "image": "A-DSCF0604-2.50s.jpg"
+  },
+  {
+    "label": "B",
+    "source": "/Users/kristofkubina/Pictures/2026 Noralights Pannonia Studio/DSCF0574.MOV",
+    "seconds": 2.75,
+    "description": "Over the shoulder; face hidden",
+    "image": "B-DSCF0574-2.75s.jpg"
+  },
+  {
+    "label": "C",
+    "source": "/Users/kristofkubina/Pictures/2026 Noralights Pannonia Studio/Pannonia video\u0301k/IMG_0131.MOV",
+    "seconds": 30,
+    "description": "Partial profile + hands and keyboard",
+    "image": "C-IMG_0131-30.00s.jpg"
+  },
+  {
+    "label": "D",
+    "source": "/Users/kristofkubina/Pictures/2026 Noralights Pannonia Studio/DSCF0614.MOV",
+    "seconds": 22.02,
+    "description": "Looking down at the keys",
+    "image": "D-DSCF0614-22.02s.jpg"
+  },
+  {
+    "label": "E",
+    "source": "/Users/kristofkubina/Pictures/2026 Noralights Pannonia Studio/DSCF0628.MOV",
+    "seconds": 3.25,
+    "description": "Face reflected in the piano lid",
+    "image": "E-DSCF0628-3.25s.jpg"
+  },
+  {
+    "label": "F",
+    "source": "/Users/kristofkubina/Pictures/2026 Noralights Pannonia Studio/DSCF0580.MOV",
+    "seconds": 3.75,
+    "description": "Hands and piano; face outside frame",
+    "image": "F-DSCF0580-3.75s.jpg"
+  },
+  {
+    "label": "G",
+    "source": "/Users/kristofkubina/Pictures/2026 Noralights Pannonia Studio/DSCF0607.MOV",
+    "seconds": 2.92,
+    "description": "Through glass, with soft reflections",
+    "image": "G-DSCF0607-2.92s.jpg"
+  },
+  {
+    "label": "H",
+    "source": "/Users/kristofkubina/Pictures/2026 Noralights Pannonia Studio/DSCF0579.MOV",
+    "seconds": 3.75,
+    "description": "Closer side profile",
+    "image": "H-DSCF0579-3.75s.jpg"
+  }
+]

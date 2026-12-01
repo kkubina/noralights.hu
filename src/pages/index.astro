@@ -4,7 +4,7 @@ const photos = [
   { id: 'bass', alt: 'Bassist in headphones looking down at his strings.' },
   { id: 'vocals', alt: 'Vocalist listening through headphones at the microphone.' },
   { id: 'guitar', alt: 'Guitarist in a baseball cap holding a black Greco.' },
-  { id: 'piano', alt: 'Pianist reflected in the open lid of the grand piano.' },
+  { id: 'piano', alt: 'The pianist’s hands playing the grand piano, with her face outside the frame.' },
 ];
 ---
 <!doctype html>
@@ -59,6 +59,7 @@ const photos = [
   .vocals { grid-area: vocals; }
   .guitar { grid-area: guitar; }
   .piano { grid-area: piano; }
+  .piano img { object-position: 85% 65%; }
   .caption {
     display: flex;
     align-items: center;
@@ -94,12 +95,6 @@ const photos = [
       grid-column: 4 / -1;
       z-index: 1;
       border-inline-start: clamp(3px, .333vw, 7px) solid #191816;
-    }
-    .piano img {
-      width: 125%;
-      height: 125%;
-      inset: -12% auto auto -7%;
-      object-position: 30% center;
     }
     .caption { display: grid; justify-content: stretch; gap: 1.1rem; padding: 1.25rem 4vw max(1.4rem, env(safe-area-inset-bottom)); }
     h1 { font-size: 14.8vw; }
